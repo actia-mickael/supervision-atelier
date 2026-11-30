@@ -11,7 +11,7 @@ Réalisé par **ACT-IA** pour un industriel français · En cours de développem
 > **Ceci est une présentation.** Le code source appartient au projet client et reste privé. Démonstration sur demande.
 
 <p align="center"><img src="captures/apercu.png" alt="Vue par équipe" width="100%"></p>
-<p align="center"><sub>La vue par équipe : qui est en poste, qui attend une affectation, où se trouvent les écarts. Données simulées, noms inventés.</sub></p>
+<p align="center"><sub>La vue par équipe : qui est en poste, qui attend une affectation, où se trouvent les écarts. Données simulées, noms inventés, codes de postes floutés.</sub></p>
 
 ---
 
